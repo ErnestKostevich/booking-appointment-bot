@@ -137,13 +137,13 @@ booking-appointment-bot/
 >
 > Or pick from **9 turnkey Telegram bots** (AI support, autoposter, Stars/USDT paywall, wallet tracker, Mini App admin, web monitor, booking, channel analytics, Telegram shop & orders): **$79–$149 / 5 000–9 000 ₽**, delivered in 24–72h. Payment via **USDT / Telegram Stars**, no Stripe.
 >
-> 🌐 Portfolio: [kostevich-ernest.vercel.app](https://kostevich-ernest.vercel.app) (EN) · [ernest-kostevich.vercel.app](https://ernest-kostevich.vercel.app) (RU)
+> 🌐 Portfolio: [ernest-kostevich.vercel.app](https://ernest-kostevich.vercel.app) (EN) · [kostevich-ernest.vercel.app](https://kostevich-ernest.vercel.app) (RU)
 
 ### 🇷🇺 Коротко по-русски
 
 Бесплатный бот онлайн-записи для Telegram: услуги, свободные слоты, защита от двойной записи, напоминания и админ-панель с выгрузкой CSV, без платных API.
 **Нужны свои правила записи, несколько мастеров или деплой на VPS за 24ч?** Пишите [@ErnKostevich](https://t.me/ErnKostevich), от 3 000 ₽. Готовые боты под ключ: 5 000–9 000 ₽, оплата USDT / Telegram Stars.
-Портфолио: [ernest-kostevich.vercel.app](https://ernest-kostevich.vercel.app)
+Портфолио: [kostevich-ernest.vercel.app](https://kostevich-ernest.vercel.app)
 
 ---
 
