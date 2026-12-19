@@ -9,6 +9,10 @@
 ![Paid APIs](https://img.shields.io/badge/Paid%20APIs-%240-22c55e)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> 🚀 **[Try the Live Demo →](https://t.me/ernest_bots_demo_bot)** [@ernest_bots_demo_bot](https://t.me/ernest_bots_demo_bot): a live 24/7 interactive Telegram showcase (EN/RU: booking, shop, alerts).
+>
+> 💬 **Need a custom bot?** Message [@ErnKostevich](https://t.me/ErnKostevich).
+
 Clients pick a service, a date and a free time slot right inside Telegram. You get an instant notification with Approve / Cancel buttons, and the bot reminds the client before the visit. Built for barbershops, beauty studios, tutors, coaches, clinics and local businesses. Only two dependencies: `aiogram` and `tzdata`.
 
 ---
